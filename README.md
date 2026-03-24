@@ -1,2 +1,2 @@
 # python-projects
-python based exersizes
+print("Basic Python Exersizes by Using Programiz Online Compiler")
